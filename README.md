@@ -1,5 +1,20 @@
 # Object Oriented Programming Lab - Bookstore 
 
+## Completed Functionality
+
+This project now includes two beginner OOP models for the bookstore lab:
+
+* `Book(title, page_count)` stores a book title and validates that `page_count` is an integer.
+* `Book.turn_page()` prints `Flipping the page...wow, you read fast!`
+* `Coffee(size, price)` stores a coffee size and price, and validates size as `Small`, `Medium`, or `Large`.
+* `Coffee.tip()` prints `This coffee is great, here's a tip!` and adds `1` to the coffee price.
+
+Tested with:
+
+```console
+.venv\Scripts\python.exe -m pytest -q lib\testing\book_test.py lib\testing\coffee_test.py
+```
+
 This scenario should encompass all of the topics provided in the module. Now that you’ve delved into creating a new class in Python it is now time to practice this concept.
 
 ## The Scenario
